@@ -13,7 +13,8 @@ Each project represents a journey of exploration — blending automation, analyt
 
 Recent and upcoming projects include:
 - 🛡️ **[Claude-LFE](https://github.com/StChiotis/Claude-LFE)** 🚀 *just shipped* — make your AI agents reliable **session after session**, not just in the demo !
-    - _a ready-to-clone Claude Code scaffold where the human stays on the wheel and reliability is **measured, not asserted**.  · [▶ intro deck](https://stchiotis.github.io/Claude-LFE.intro/) 
+    - _a ready-to-clone Claude Code scaffold where the human stays on the wheel and reliability is **measured, not asserted**.  · 
+    [▶ INTRO DECK](https://stchiotis.github.io/Claude-LFE.intro/) 
 - 🧱 **[Library-First Engineering (LFE)](https://github.com/StChiotis/Library-First-Engineering)** — a framework to build your Agentic-AI Applications !
     - _ready to strengthen your ideas for enterprise scale?_
 - 🛒 **[AI Supermarket Parser](https://github.com/StChiotis/ai_prise_parser_pipeline)** — real-world end-to-end AI pipeline that saves you money on groceries this week, not someday !
